@@ -1,5 +1,5 @@
 # database-proj-library management system
-# Library Management System
+
 
 A desktop-based library management system developed using Python, MariaDB, and Tkinter as part of a university database course project.
 
